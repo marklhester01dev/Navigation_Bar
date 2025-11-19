@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="nav.css" />
+    <title>Navigation Bar</title>
+  </head>
+  <body>
+    <nav>
+      <ul class="sidebar">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Services</a></li>
+        <li><a href="#">Contact</a></li>
+        <li><a href="#">Login</a></li>
+        <li><a href="#">Sign up</a></li>
+        <li><a href="#">Get Started</a></li>
+        <li class="exit" onclick="hideSidebar()"><a href="#">Exit</a></li>
+      </ul>
+
+      <ul class="header-nav">
+        <li><a href="#">Learning Academy</a></li>
+        <li class="hidemenu"><a href="#">Home</a></li>
+        <li class="hidemenu"><a href="#">About</a></li>
+        <li class="hidemenu"><a href="#">Services</a></li>
+        <li class="hidemenu"><a href="#">Contact</a></li>
+        <li class="hidemenu"><a href="#">Login</a></li>
+        <li class="hidemenu"><a href="#">Sign up</a></li>
+        <button class="hidemenu">Get Started</button>
+        <li onclick="showSidebar()">
+          <a class="burger" href="#"
+            ><img class="hamburger" src="menu.svg" alt=""
+          /></a>
+        </li>
+      </ul>
+    </nav>
+
+    <script src="nav.js"></script>
+  </body>
+</html>
